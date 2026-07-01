@@ -1,0 +1,14 @@
+C:\Users\User\OneDrive\Desktop\Student_app\Student_app\bin\Debug\net8.0\Student_app.exe
+C:\Users\User\OneDrive\Desktop\Student_app\Student_app\bin\Debug\net8.0\Student_app.deps.json
+C:\Users\User\OneDrive\Desktop\Student_app\Student_app\bin\Debug\net8.0\Student_app.runtimeconfig.json
+C:\Users\User\OneDrive\Desktop\Student_app\Student_app\bin\Debug\net8.0\Student_app.dll
+C:\Users\User\OneDrive\Desktop\Student_app\Student_app\bin\Debug\net8.0\Student_app.pdb
+C:\Users\User\OneDrive\Desktop\Student_app\Student_app\obj\Debug\net8.0\Student_app.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Desktop\Student_app\Student_app\obj\Debug\net8.0\Student_app.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Desktop\Student_app\Student_app\obj\Debug\net8.0\Student_app.AssemblyInfo.cs
+C:\Users\User\OneDrive\Desktop\Student_app\Student_app\obj\Debug\net8.0\Student_app.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Desktop\Student_app\Student_app\obj\Debug\net8.0\Student_app.dll
+C:\Users\User\OneDrive\Desktop\Student_app\Student_app\obj\Debug\net8.0\refint\Student_app.dll
+C:\Users\User\OneDrive\Desktop\Student_app\Student_app\obj\Debug\net8.0\Student_app.pdb
+C:\Users\User\OneDrive\Desktop\Student_app\Student_app\obj\Debug\net8.0\Student_app.genruntimeconfig.cache
+C:\Users\User\OneDrive\Desktop\Student_app\Student_app\obj\Debug\net8.0\ref\Student_app.dll
